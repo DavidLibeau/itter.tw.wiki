@@ -1,0 +1,45 @@
+
+## Installation
+>This client can be launch in local host. 
+
+### What you need
+1. [NodeJS](https://nodejs.org/)
+2. Node modules :
+  * [Twit](https://www.npmjs.com/package/twit)
+  * [socket.io](https://socket.io/)
+  * [ExpressJS](https://expressjs.com/)
+3. a web browser
+4. a valid Twitter account
+
+### How to
+1. Install all requirements
+2. Put the _app.js_ and _index.html_ files in your server/localhost directory
+3. Create an Twitter app at [apps.twitter.com](https://apps.twitter.com/app/new) with these info :
+  * Name : <code>itter.tw</code>
+  * Description : <code>itter.tw, cool Twitter client.</code>
+  * Website : <code>https://itter.tw/</code>
+4. Create a _tokens.json_ file, with the data of your app
+
+ ```
+ {
+    "consumer_key":"...",
+    "consumer_secret":"...",
+    "access_token":"...",
+    "access_token_secret":"..."
+ }
+ ```
+ 
+5. Put your server adress in _index.html_
+
+ ```
+ var socket = io.connect('...');
+ ```
+ 
+6. Launch the script
+
+ ```
+ node apps.js
+ ```
+ 
+7. Connect to your page _index.html_ on port :8080
+8. That'ts it. So simple!
